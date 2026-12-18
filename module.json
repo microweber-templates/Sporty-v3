@@ -1,0 +1,11 @@
+{
+    "name": "Sporty",
+    "alias": "sporty",
+    "description": "Sporty — a thin child of the Base template.",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\Sporty\\Providers\\SportyTemplateServiceProvider"
+    ],
+    "files": []
+}
